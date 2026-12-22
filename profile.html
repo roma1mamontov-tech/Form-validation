@@ -1,0 +1,19 @@
+<head>
+        <title>User Profile</title>
+    <style>
+        body { font-family: sans-serif; padding: 50px; text-align: center; }
+        h1 { color: #f2796e; }
+    </style>
+</head>
+<body>
+
+    <h1>Welcome, <span id="display-username"></span>!</h1>
+    <p>Your registered email: <span id="display-email"></span></p>
+
+    <script>
+                document.getElementById("display-username").innerText = localStorage.getItem("username");
+        document.getElementById("display-email").innerText = localStorage.getItem("email");
+    </script>
+
+</body>
+</html>
